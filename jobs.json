@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T03:16:31+00:00",
+ "updated": "2026-12-27T03:16:41+00:00",
  "count": 400,
  "jobs": [
   {
-   "id": "U63QhSOp0D9tNk4",
-   "title": "Senior Quantitative Developer",
+   "id": "eXw8yXd5D1kZWBM",
+   "title": "Software Engineer, AI Agents",
    "company": "True Talent Solutions Partners",
-   "url": "https://aiapply.co/jobs/U63QhSOp0D9tNk4?l=2250f&utm_source=github&utm_medium=readme&utm_content=U63QhSOp0D9tNk4&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/eXw8yXd5D1kZWBM?l=2250f&utm_source=github&utm_medium=readme&utm_content=eXw8yXd5D1kZWBM&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
-   "salary_min": 48000.0,
-   "salary_max": 96000.0,
+   "salary_min": 200000.0,
+   "salary_max": 320000.0,
    "salary_period": "year",
    "experience": "Senior",
    "job_type": "Full-time",
@@ -18,18 +18,279 @@
     "Software"
    ],
    "skills": [
-    "Automated testing",
-    "Derivatives",
-    "Django",
-    "Financial instruments",
-    "Financial risk modeling",
-    "Options",
-    "Production software engineering",
-    "Python",
-    "Quantitative modeling",
-    "Structured products"
+    "AI Architecture",
+    "AI Product Development",
+    "AI Prototyping",
+    "Applied Machine Learning",
+    "Backend Architecture",
+    "Data Agents",
+    "Large Language Models",
+    "Product Development",
+    "Software Engineering",
+    "TypeScript"
    ],
-   "posted": "2026-12-25T17:53:28Z"
+   "posted": "2026-12-27T01:15:00Z"
+  },
+  {
+   "id": "FwENkhsW4tE9fDr",
+   "title": "Engineering Manager",
+   "company": "True Talent Solutions Partners",
+   "url": "https://aiapply.co/jobs/FwENkhsW4tE9fDr?l=2250f&utm_source=github&utm_medium=readme&utm_content=FwENkhsW4tE9fDr&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 225000.0,
+   "salary_max": 300000.0,
+   "salary_period": "year",
+   "experience": "Manager",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Backend Development",
+    "Career Development",
+    "Engineering Management",
+    "Hiring",
+    "People Management",
+    "Performance Management",
+    "Planning",
+    "Production Coding",
+    "Software Engineering",
+    "TypeScript"
+   ],
+   "posted": "2026-12-27T00:44:59Z"
+  },
+  {
+   "id": "6aJPhDH5JZ6Vhn3",
+   "title": "Director of Engineering (Product)",
+   "company": "True Talent Solutions Partners",
+   "url": "https://aiapply.co/jobs/6aJPhDH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6aJPhDH5JZ6Vhn3&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 210000.0,
+   "salary_max": 240000.0,
+   "salary_period": "year",
+   "experience": "Director",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "AWS",
+    "Backend Architecture",
+    "Engineering Management",
+    "Product Management",
+    "Python",
+    "React",
+    "Software Engineering",
+    "Team Leadership",
+    "Technical Strategy",
+    "TypeScript"
+   ],
+   "posted": "2026-12-26T18:05:06Z"
+  },
+  {
+   "id": "j39YUPAWIFAl3OE",
+   "title": "Software Engineer, Security",
+   "company": "True Talent Solutions Partners",
+   "url": "https://aiapply.co/jobs/j39YUPAWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j39YUPAWIFAl3OE&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 200000.0,
+   "salary_max": 250000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Application Security",
+    "Code Review",
+    "Go",
+    "Product Security",
+    "Secure Design",
+    "Security Compliance",
+    "Security Engineering",
+    "Security Reviews",
+    "Threat Modeling",
+    "Vulnerability Management"
+   ],
+   "posted": "2026-12-26T17:56:43Z"
+  },
+  {
+   "id": "BFmZDfW6dDpi3xf",
+   "title": "Research Crawling Engineer",
+   "company": "True Talent Solutions Partners",
+   "url": "https://aiapply.co/jobs/BFmZDfW6dDpi3xf?l=2250f&utm_source=github&utm_medium=readme&utm_content=BFmZDfW6dDpi3xf&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 160000.0,
+   "salary_max": 250000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "C++",
+    "Data pipelines",
+    "Distributed systems",
+    "Go",
+    "HTTP",
+    "Java",
+    "Networking",
+    "Python",
+    "Rust",
+    "Web crawling"
+   ],
+   "posted": "2026-12-26T17:46:42Z"
+  },
+  {
+   "id": "3JcQUf8NbQpMk7J",
+   "title": "Product Engineer, Healthcare Operations",
+   "company": "Clera",
+   "url": "https://aiapply.co/jobs/3JcQUf8NbQpMk7J?l=2250f&utm_source=github&utm_medium=readme&utm_content=3JcQUf8NbQpMk7J&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Backend Development",
+    "Benefits Verification",
+    "Documentation Workflows",
+    "Eligibility Verification",
+    "Event-Driven Architecture",
+    "FastAPI",
+    "Payer Operations",
+    "Prior Authorization",
+    "Python",
+    "Revenue Cycle Management"
+   ],
+   "posted": "2026-12-26T17:05:58Z"
+  },
+  {
+   "id": "ynC00vw7RruhNlU",
+   "title": "Salesforce Developer - Remote",
+   "company": "VXForward",
+   "url": "https://aiapply.co/jobs/ynC00vw7RruhNlU?l=2250f&utm_source=github&utm_medium=readme&utm_content=ynC00vw7RruhNlU&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 135200.0,
+   "salary_max": 145600.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "AI agent development",
+    "Conversational design",
+    "CRM",
+    "LLM integration",
+    "Prompt engineering",
+    "Salesforce Agentforce",
+    "Salesforce Data Cloud",
+    "System integration",
+    "Troubleshooting",
+    "Workflow automation"
+   ],
+   "posted": "2026-12-26T11:23:02Z"
+  },
+  {
+   "id": "4vnAQyXAibel2N5",
+   "title": "Salesforce Technical Architect - Remote",
+   "company": "VXForward",
+   "url": "https://aiapply.co/jobs/4vnAQyXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vnAQyXAibel2N5&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 187200.0,
+   "salary_max": 197600.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Data Integration",
+    "Proof of Concept (POC) Development",
+    "Requirements Analysis",
+    "Salesforce CRM",
+    "Salesforce Data Cloud (Data 360)",
+    "Salesforce Marketing Cloud",
+    "Solution Architecture",
+    "Technical Design",
+    "Technical Documentation",
+    "WebSDK"
+   ],
+   "posted": "2026-12-26T11:20:51Z"
+  },
+  {
+   "id": "fSgYW86aTSO7Zzj",
+   "title": "Junior ServiceNow Developer",
+   "company": "Precision Micro Skills",
+   "url": "https://aiapply.co/jobs/fSgYW86aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fSgYW86aTSO7Zzj&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Automated Testing",
+    "CSS",
+    "Flow Designer",
+    "HTML",
+    "JavaScript",
+    "Relational Databases",
+    "REST APIs",
+    "Scripting",
+    "ServiceNow",
+    "Web Development"
+   ],
+   "posted": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": "oG3CyqznRNODwmB",
+   "title": "Junior ServiceNow Engineer",
+   "company": "Precision Micro Skills",
+   "url": "https://aiapply.co/jobs/oG3CyqznRNODwmB?l=2250f&utm_source=github&utm_medium=readme&utm_content=oG3CyqznRNODwmB&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "CMDB",
+    "MID Server Configuration",
+    "Platform Configuration",
+    "Platform Maintenance",
+    "REST APIs",
+    "ServiceNow",
+    "ServiceNow Discovery",
+    "System Integration",
+    "Troubleshooting",
+    "Workflow Automation"
+   ],
+   "posted": "2026-12-26T00:00:00Z"
   },
   {
    "id": "bqTMDMrG6s4ta3T",
@@ -61,37 +322,6 @@
    "posted": "2026-12-25T13:45:14Z"
   },
   {
-   "id": "OHvVk64nDoiWVSY",
-   "title": "Lead Solutions Architect - SAP SuccessFactors HR",
-   "company": "Acuity Inc.",
-   "url": "https://aiapply.co/jobs/OHvVk64nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=OHvVk64nDoiWVSY&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "GA"
-   ],
-   "salary_min": 150000.0,
-   "salary_max": 271000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "APIs",
-    "CPI (Cloud Platform Integration)",
-    "Data architecture",
-    "HR processes",
-    "HR technology",
-    "Integration controls",
-    "Middleware",
-    "Reporting and analytics",
-    "SAP SuccessFactors",
-    "Solution architecture"
-   ],
-   "posted": "2026-12-25T08:00:00Z"
-  },
-  {
    "id": "U6WL2vOp0D9tNk4",
    "title": "DevOps Engineer - Remote",
    "company": "Glassbox Ltd.",
@@ -119,6 +349,64 @@
     "Terraform"
    ],
    "posted": "2026-12-25T06:53:15Z"
+  },
+  {
+   "id": "l4LBqae14Z6kH9Y",
+   "title": "Senior Software Engineer, Cloud Reliability",
+   "company": "Zilliz",
+   "url": "https://aiapply.co/jobs/l4LBqae14Z6kH9Y?l=2250f&utm_source=github&utm_medium=readme&utm_content=l4LBqae14Z6kH9Y&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "Cloud computing",
+    "Cloud reliability engineering",
+    "Distributed systems",
+    "Docker",
+    "Go",
+    "Incident response",
+    "Kubernetes",
+    "Python",
+    "Root cause analysis",
+    "Software engineering"
+   ],
+   "posted": "2026-12-25T05:01:31Z"
+  },
+  {
+   "id": "cgR4MKBRKEhUZTx",
+   "title": "Staff Machine Learning Engineer, Ads Measurement",
+   "company": "Reddit",
+   "url": "https://aiapply.co/jobs/cgR4MKBRKEhUZTx?l=2250f&utm_source=github&utm_medium=readme&utm_content=cgR4MKBRKEhUZTx&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 230000.0,
+   "salary_max": 322000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Ads Measurement Modeling",
+    "Feature Engineering",
+    "Identity Resolution",
+    "Machine Learning",
+    "Machine Learning Frameworks",
+    "Model Inference",
+    "Model Training",
+    "PyTorch",
+    "Software Engineering",
+    "TensorFlow"
+   ],
+   "posted": "2026-12-25T00:14:25Z"
   },
   {
    "id": "aRTFzxIu9DPjIi2",
@@ -443,7 +731,7 @@
    "id": "l4ySVSe14Z6kH9Y",
    "title": "Junior Software QA Tester - Contingent",
    "company": "Aretum",
-   "url": "https://aiapply.co/jobs/l4ySVSe14Z6kH9Y?l=2250f&utm_source=github&utm_medium=readme&utm_content=l4ySVSe14Z6kH9Y&utm_job_tier=2&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/l4ySVSe14Z6kH9Y?l=2250f&utm_source=github&utm_medium=readme&utm_content=l4ySVSe14Z6kH9Y&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 80000.0,
@@ -933,6 +1221,35 @@
    "posted": "2026-12-24T17:07:15Z"
   },
   {
+   "id": "j3QPt4AWIFAl3OE",
+   "title": "Staff Engineer",
+   "company": "Key Data Dashboard",
+   "url": "https://aiapply.co/jobs/j3QPt4AWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j3QPt4AWIFAl3OE&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "Backend Development",
+    "Cloud Platforms",
+    "Data Platforms",
+    "Database Migration",
+    "Database Schema Design",
+    "Production Software Engineering",
+    "Query Optimization",
+    "Relational Databases",
+    "Software Architecture",
+    "System Design"
+   ],
+   "posted": "2026-12-24T17:02:43Z"
+  },
+  {
    "id": "Ghfk1nZDN3RWQUM",
    "title": "DevOps/Data Engineer",
    "company": "Capital Technology Group",
@@ -1391,69 +1708,6 @@
    "posted": "2026-12-24T03:49:59Z"
   },
   {
-   "id": "LT1TsvxEZrbKUJA",
-   "title": "Staff/Principal Software Engineer",
-   "company": "True Talent Solutions Partners",
-   "url": "https://aiapply.co/jobs/LT1TsvxEZrbKUJA?l=2250f&utm_source=github&utm_medium=readme&utm_content=LT1TsvxEZrbKUJA&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 250000.0,
-   "salary_max": 300000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "Backend Development",
-    "Billing and Payments",
-    "Bun",
-    "Early-Stage Startup Experience",
-    "Financial Technology",
-    "Full-Stack Development",
-    "Production Service Ownership",
-    "Software Engineering",
-    "SvelteKit",
-    "TypeScript"
-   ],
-   "posted": "2026-12-24T02:28:38Z"
-  },
-  {
-   "id": "bqaSKXrG6s4ta3T",
-   "title": "Forward Deployed Engineer - Model Engineering - Senior - Consulting - OPEN Location",
-   "company": "EY",
-   "url": "https://aiapply.co/jobs/bqaSKXrG6s4ta3T?l=2250f&utm_source=github&utm_medium=readme&utm_content=bqaSKXrG6s4ta3T&utm_job_tier=2&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "FL",
-    "AL",
-    "GA",
-    "WV"
-   ],
-   "salary_min": 106900.0,
-   "salary_max": 200600.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Agentic AI",
-    "AI Deployment and Monitoring",
-    "AI Solution Architecture",
-    "Artificial Intelligence",
-    "Cloud Computing",
-    "Data Engineering",
-    "Foundation Models",
-    "Generative AI",
-    "Machine Learning",
-    "Python"
-   ],
-   "posted": "2026-12-24T02:00:00Z"
-  },
-  {
    "id": "HIDaTJv98UK2cy5",
    "title": "Sr Software Engineer - Front End/Back End (Library of Congress)",
    "company": "Ad Hoc",
@@ -1541,6 +1795,35 @@
     "Technical mentoring"
    ],
    "posted": "2026-12-24T00:29:52Z"
+  },
+  {
+   "id": "3JN7J58NbQpMk7J",
+   "title": "Senior Engineer Software",
+   "company": "Empower",
+   "url": "https://aiapply.co/jobs/3JN7J58NbQpMk7J?l=2250f&utm_source=github&utm_medium=readme&utm_content=3JN7J58NbQpMk7J&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 107800.0,
+   "salary_max": 152275.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "Code Review",
+    "Cross-Functional Collaboration",
+    "Debugging",
+    "Full-Stack Development",
+    "Mentoring",
+    "Problem Solving",
+    "Programming Languages",
+    "Software Architecture",
+    "Software Development",
+    "Technical Leadership"
+   ],
+   "posted": "2026-12-24T00:00:00Z"
   },
   {
    "id": "4vn5SxXAibel2N5",
@@ -1830,39 +2113,10 @@
    "posted": "2026-12-24T00:00:00Z"
   },
   {
-   "id": "G1nsHvZDN3RWQUM",
-   "title": "Senior Full Stack Engineer - NBA",
-   "company": "Humana",
-   "url": "https://aiapply.co/jobs/G1nsHvZDN3RWQUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=G1nsHvZDN3RWQUM&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 106900.0,
-   "salary_max": 147000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "API development",
-    "Data modeling",
-    "Front-end design",
-    "Full stack development",
-    "Kafka",
-    "Node.js",
-    "PostgreSQL",
-    "React",
-    "REST API",
-    "TypeScript"
-   ],
-   "posted": "2026-12-24T00:00:00Z"
-  },
-  {
    "id": "HID7Oov98UK2cy5",
    "title": "SDET Engineer",
    "company": "Bright Vision Technologies",
-   "url": "https://aiapply.co/jobs/HID7Oov98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HID7Oov98UK2cy5&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/HID7Oov98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HID7Oov98UK2cy5&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 100000.0,
@@ -1946,35 +2200,6 @@
    "posted": "2026-12-24T00:00:00Z"
   },
   {
-   "id": "LT1ysUxEZrbKUJA",
-   "title": "Cloud Network Engineer",
-   "company": "Leidos",
-   "url": "https://aiapply.co/jobs/LT1ysUxEZrbKUJA?l=2250f&utm_source=github&utm_medium=readme&utm_content=LT1ysUxEZrbKUJA&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 49550.0,
-   "salary_max": 89300.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "AWS",
-    "Cloud networking",
-    "DNS",
-    "Enterprise networking",
-    "Firewalls",
-    "Google Cloud Platform",
-    "Microsoft Azure",
-    "Network monitoring",
-    "Routing and switching",
-    "VPN"
-   ],
-   "posted": "2026-12-24T00:00:00Z"
-  },
-  {
    "id": "MYvN9311NQXPdh5",
    "title": "Data Managment Software Engineer",
    "company": "General Dynamics Information Technology",
@@ -2031,6 +2256,35 @@
     "Spring Boot",
     "Spring MVC",
     "TypeScript"
+   ],
+   "posted": "2026-12-24T00:00:00Z"
+  },
+  {
+   "id": "NBpFcfCmerfySwi",
+   "title": "Active Directory Engineer",
+   "company": "Leidos",
+   "url": "https://aiapply.co/jobs/NBpFcfCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NBpFcfCmerfySwi&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 60900.0,
+   "salary_max": 110450.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Active Directory",
+    "Azure Active Directory",
+    "Directory Security",
+    "Directory Services Administration",
+    "Directory Services Design",
+    "Group Policy",
+    "Identity and Access Management",
+    "Single Sign-On",
+    "Systems Integration",
+    "Troubleshooting"
    ],
    "posted": "2026-12-24T00:00:00Z"
   },
@@ -2369,35 +2623,6 @@
    "posted": "2026-12-24T00:00:00Z"
   },
   {
-   "id": "l4yHlDe14Z6kH9Y",
-   "title": "Senior AI Architect",
-   "company": "Slate Technologies",
-   "url": "https://aiapply.co/jobs/l4yHlDe14Z6kH9Y?l=2250f&utm_source=github&utm_medium=readme&utm_content=l4yHlDe14Z6kH9Y&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Agent frameworks",
-    "AI architecture",
-    "Large language models",
-    "Machine learning",
-    "Prompt engineering",
-    "Python",
-    "PyTorch",
-    "Retrieval-augmented generation",
-    "SQL",
-    "Vector databases"
-   ],
-   "posted": "2026-12-24T00:00:00Z"
-  },
-  {
    "id": "nKWq0mboOMr37Rm",
    "title": "DevSecOps Engineer",
    "company": "Baker Tilly",
@@ -2427,6 +2652,35 @@
     "Security Operations",
     "Software Composition Analysis (SCA)",
     "Vulnerability Management"
+   ],
+   "posted": "2026-12-24T00:00:00Z"
+  },
+  {
+   "id": "qUgQp5iCK0LFpYS",
+   "title": "Consulting Solutions Architect – HI",
+   "company": "CDW",
+   "url": "https://aiapply.co/jobs/qUgQp5iCK0LFpYS?l=2250f&utm_source=github&utm_medium=readme&utm_content=qUgQp5iCK0LFpYS&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 108000.0,
+   "salary_max": 170010.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Enterprise Infrastructure",
+    "IBM LinuxONE",
+    "Linux",
+    "Requirements Analysis",
+    "Solution Architecture",
+    "Solution Design",
+    "Systems Engineering",
+    "Technical Discovery",
+    "Technical Pre-Sales",
+    "Technical Sales"
    ],
    "posted": "2026-12-24T00:00:00Z"
   },
@@ -2604,7 +2858,7 @@
    "id": "WsmukpTmP39ubqz",
    "title": "Senior Site Reliability Engineer",
    "company": "Subzero Labs",
-   "url": "https://aiapply.co/jobs/WsmukpTmP39ubqz?l=2250f&utm_source=github&utm_medium=readme&utm_content=WsmukpTmP39ubqz&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/WsmukpTmP39ubqz?l=2250f&utm_source=github&utm_medium=readme&utm_content=WsmukpTmP39ubqz&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 195000.0,
@@ -2891,6 +3145,35 @@
    "posted": "2026-12-23T21:28:00Z"
   },
   {
+   "id": "3Jmxj98NbQpMk7J",
+   "title": "Sr. Systems Engineer II (Remote Eligible)",
+   "company": "Smartsheet",
+   "url": "https://aiapply.co/jobs/3Jmxj98NbQpMk7J?l=2250f&utm_source=github&utm_medium=readme&utm_content=3Jmxj98NbQpMk7J&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 175000.0,
+   "salary_max": 227500.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Automation",
+    "AWS",
+    "CI/CD",
+    "Cloud Computing",
+    "Infrastructure as Code",
+    "Linux",
+    "Systems Administration",
+    "Systems Engineering",
+    "Terraform",
+    "Windows"
+   ],
+   "posted": "2026-12-23T21:18:33Z"
+  },
+  {
    "id": "dfTryxUdJQVyuvj",
    "title": "Senior Software Engineer (Backend Development)",
    "company": "Smartsheet Job Ads",
@@ -2947,6 +3230,64 @@
     "TypeScript"
    ],
    "posted": "2026-12-23T21:18:33Z"
+  },
+  {
+   "id": "6aNS92H5JZ6Vhn3",
+   "title": "Software Engineer II, AI Experience (Remote Eligible)",
+   "company": "Smartsheet",
+   "url": "https://aiapply.co/jobs/6aNS92H5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6aNS92H5JZ6Vhn3&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 125000.0,
+   "salary_max": 175000.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "AI Agents",
+    "API Design",
+    "Data Modeling",
+    "Full-Stack Development",
+    "LLM Applications",
+    "Prompt Engineering",
+    "Python",
+    "React",
+    "Software Engineering",
+    "TypeScript"
+   ],
+   "posted": "2026-12-23T21:18:32Z"
+  },
+  {
+   "id": "MYEass11NQXPdh5",
+   "title": "Software Engineer I (Remote Eligible)",
+   "company": "Smartsheet",
+   "url": "https://aiapply.co/jobs/MYEass11NQXPdh5?l=2250f&utm_source=github&utm_medium=readme&utm_content=MYEass11NQXPdh5&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 107500.0,
+   "salary_max": 147500.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "AI tools",
+    "AWS",
+    "cloud infrastructure",
+    "distributed systems",
+    "full-stack development",
+    "Java",
+    "kotlin",
+    "React",
+    "REST APIs",
+    "TypeScript"
+   ],
+   "posted": "2026-12-23T21:18:32Z"
   },
   {
    "id": "6StbNDH5JZ6Vhn3",
@@ -3034,6 +3375,35 @@
     "WebGL"
    ],
    "posted": "2026-12-23T21:07:30Z"
+  },
+  {
+   "id": "sPwS7njKulp4kyJ",
+   "title": "Staff AI Engineer",
+   "company": "Cobalt",
+   "url": "https://aiapply.co/jobs/sPwS7njKulp4kyJ?l=2250f&utm_source=github&utm_medium=readme&utm_content=sPwS7njKulp4kyJ&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 200000.0,
+   "salary_max": 240000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Agent Reliability",
+    "AI Agents",
+    "Distributed Systems",
+    "Evaluation Frameworks",
+    "LLM",
+    "Model Deployment",
+    "Model Evaluation",
+    "Observability & Monitoring",
+    "Security",
+    "Tool Integration"
+   ],
+   "posted": "2026-12-23T21:03:35Z"
   },
   {
    "id": "xt1pWVcT9esXfSL",
@@ -3302,35 +3672,6 @@
    "posted": "2026-12-23T20:08:32Z"
   },
   {
-   "id": "Vp6U66G8MJrCtA9",
-   "title": "Software Engineer - Fullstack, US Remote",
-   "company": "Brigit",
-   "url": "https://aiapply.co/jobs/Vp6U66G8MJrCtA9?l=2250f&utm_source=github&utm_medium=readme&utm_content=Vp6U66G8MJrCtA9&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 155000.0,
-   "salary_max": 170000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "AI tooling",
-    "Docker",
-    "GraphQL",
-    "Java",
-    "Kubernetes",
-    "React",
-    "React Native",
-    "REST API",
-    "SQL",
-    "TypeScript"
-   ],
-   "posted": "2026-12-23T20:07:31Z"
-  },
-  {
    "id": "IVlquLoptMhoKUB",
    "title": "Full Stack Engineer (Frontend-Leaning)",
    "company": "RE Partners",
@@ -3418,6 +3759,35 @@
     "Unity Catalog"
    ],
    "posted": "2026-12-23T19:53:35Z"
+  },
+  {
+   "id": "QxS6pW9ALzIqX3l",
+   "title": "Senior iOS Engineer",
+   "company": "Nametag",
+   "url": "https://aiapply.co/jobs/QxS6pW9ALzIqX3l?l=2250f&utm_source=github&utm_medium=readme&utm_content=QxS6pW9ALzIqX3l&utm_job_tier=2&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 160000.0,
+   "salary_max": 185000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "App Store Release Management",
+    "AVFoundation",
+    "Camera Capture",
+    "Image Processing",
+    "iOS Architecture",
+    "iOS Concurrency",
+    "iOS Development",
+    "Memory Management",
+    "Mobile Security",
+    "Swift"
+   ],
+   "posted": "2026-12-23T19:31:54Z"
   },
   {
    "id": "iOjT0TlmuFbQSGE",
@@ -3510,7 +3880,7 @@
    "id": "nKBN0PboOMr37Rm",
    "title": "Software Developer (C) - CNIC",
    "company": "NEMEAN SOLUTIONS LLC",
-   "url": "https://aiapply.co/jobs/nKBN0PboOMr37Rm?l=2250f&utm_source=github&utm_medium=readme&utm_content=nKBN0PboOMr37Rm&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/nKBN0PboOMr37Rm?l=2250f&utm_source=github&utm_medium=readme&utm_content=nKBN0PboOMr37Rm&utm_job_tier=2&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 105000.0,
@@ -3799,35 +4169,6 @@
    "posted": "2026-12-23T17:55:31Z"
   },
   {
-   "id": "gy01sHFvrwiOFLn",
-   "title": "Engineering Manager, Security Platform",
-   "company": "True Talent Solutions Partners",
-   "url": "https://aiapply.co/jobs/gy01sHFvrwiOFLn?l=2250f&utm_source=github&utm_medium=readme&utm_content=gy01sHFvrwiOFLn&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 190000.0,
-   "salary_max": 240000.0,
-   "salary_period": "year",
-   "experience": "Manager",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Authentication",
-    "Authorization",
-    "Engineering Management",
-    "Identity and Access Management (IAM)",
-    "OAuth 2.0",
-    "OpenID Connect (OIDC)",
-    "People Management",
-    "Security Platform Engineering",
-    "Software Engineering",
-    "Team Building"
-   ],
-   "posted": "2026-12-23T17:44:51Z"
-  },
-  {
    "id": "5zAKlRSbcJW06oy",
    "title": "Sr. Solution Architect, Professional Services - Retail",
    "company": "Anaplan",
@@ -4087,6 +4428,35 @@
     "SharePoint Online"
    ],
    "posted": "2026-12-23T16:15:41Z"
+  },
+  {
+   "id": "3brWuW8NbQpMk7J",
+   "title": "Senior Deployment Engineer - Public Sector",
+   "company": "Celonis",
+   "url": "https://aiapply.co/jobs/3brWuW8NbQpMk7J?l=2250f&utm_source=github&utm_medium=readme&utm_content=3brWuW8NbQpMk7J&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 140000.0,
+   "salary_max": 155000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Business Process Improvement",
+    "Communication Skills",
+    "Data Analysis",
+    "Data Modeling",
+    "Machine Learning",
+    "Process Analytics",
+    "Process Mining",
+    "Python",
+    "SQL",
+    "Stakeholder Engagement"
+   ],
+   "posted": "2026-12-23T16:02:08Z"
   },
   {
    "id": "CTesTLrY6A4SNvl",
@@ -4364,7 +4734,7 @@
    "id": "6arTbWH5JZ6Vhn3",
    "title": "Senior Cloud Security Engineer",
    "company": "Temporal Technologies",
-   "url": "https://aiapply.co/jobs/6arTbWH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6arTbWH5JZ6Vhn3&utm_job_tier=2&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/6arTbWH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6arTbWH5JZ6Vhn3&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 144000.0,
@@ -4422,7 +4792,7 @@
    "id": "nKBhGPboOMr37Rm",
    "title": "Senior Software Developer - 301716",
    "company": "Delaware Nation Industries",
-   "url": "https://aiapply.co/jobs/nKBhGPboOMr37Rm?l=2250f&utm_source=github&utm_medium=readme&utm_content=nKBhGPboOMr37Rm&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/nKBhGPboOMr37Rm?l=2250f&utm_source=github&utm_medium=readme&utm_content=nKBhGPboOMr37Rm&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": null,
@@ -4920,7 +5290,7 @@
    "id": "4v8Ch3XAibel2N5",
    "title": "Junior AI Automation Engineer",
    "company": "Miratech",
-   "url": "https://aiapply.co/jobs/4v8Ch3XAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4v8Ch3XAibel2N5&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/4v8Ch3XAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4v8Ch3XAibel2N5&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": null,
@@ -5157,35 +5527,6 @@
    "posted": "2026-12-23T06:42:21Z"
   },
   {
-   "id": "l4LBqae14Z6kH9Y",
-   "title": "Senior Software Engineer, Cloud Reliability",
-   "company": "Zilliz",
-   "url": "https://aiapply.co/jobs/l4LBqae14Z6kH9Y?l=2250f&utm_source=github&utm_medium=readme&utm_content=l4LBqae14Z6kH9Y&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "Cloud computing",
-    "Cloud reliability engineering",
-    "Distributed systems",
-    "Docker",
-    "Go",
-    "Incident response",
-    "Kubernetes",
-    "Python",
-    "Root cause analysis",
-    "Software engineering"
-   ],
-   "posted": "2026-12-23T05:02:37Z"
-  },
-  {
    "id": "HIJFNuv98UK2cy5",
    "title": "Power Platform Developer (REMOTE)",
    "company": "Koniag Government Services, LLC",
@@ -5381,6 +5722,64 @@
    "posted": "2026-12-23T00:48:41Z"
   },
   {
+   "id": "OfG1Pl4nDoiWVSY",
+   "title": "Multinational Digital Infrastructure - Full Stack SW Eng. (US)",
+   "company": "Anduril Industries",
+   "url": "https://aiapply.co/jobs/OfG1Pl4nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=OfG1Pl4nDoiWVSY&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 191000.0,
+   "salary_max": 253000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "APIs and Microservices",
+    "Autonomy & Sensor Fusion Systems",
+    "Cloud Platforms (AWS, Azure, GCP)",
+    "Container Orchestration (Docker, Kubernetes)",
+    "Full Stack Development",
+    "Maritime Platforms & Unmanned Vehicles",
+    "Networking",
+    "Security",
+    "Software Deployment & Documentation",
+    "Systems Engineering"
+   ],
+   "posted": "2026-12-23T00:46:20Z"
+  },
+  {
+   "id": "U6o0duOp0D9tNk4",
+   "title": "Forward Deployed Software Engineer, JBLM (Active Clearance)",
+   "company": "Anduril Industries",
+   "url": "https://aiapply.co/jobs/U6o0duOp0D9tNk4?l=2250f&utm_source=github&utm_medium=readme&utm_content=U6o0duOp0D9tNk4&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 166000.0,
+   "salary_max": 253000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "C++",
+    "Computer Networking",
+    "Data Analysis",
+    "Data Processing",
+    "Distributed Systems",
+    "Go",
+    "Java",
+    "Python",
+    "Rust",
+    "Software Engineering"
+   ],
+   "posted": "2026-12-23T00:46:20Z"
+  },
+  {
    "id": "S7qLKIabf0EVMZP",
    "title": "Senior Cloud Platform Solutions Architect (VM Ware)",
    "company": "GCI",
@@ -5468,35 +5867,6 @@
    "posted": "2026-12-23T00:22:17Z"
   },
   {
-   "id": "pmgP9YMu1Pi6akd",
-   "title": "Software Engineer, (P2)",
-   "company": "Twilio",
-   "url": "https://aiapply.co/jobs/pmgP9YMu1Pi6akd?l=2250f&utm_source=github&utm_medium=readme&utm_content=pmgP9YMu1Pi6akd&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 116960.0,
-   "salary_max": 171900.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "Authentication",
-    "Authorization",
-    "Backend Development",
-    "Cloud Systems",
-    "DynamoDB",
-    "Go",
-    "Modern Programming Languages",
-    "Production Systems Operations",
-    "REST API Design",
-    "TypeScript"
-   ],
-   "posted": "2026-12-23T00:16:57Z"
-  },
-  {
    "id": "X5nk8Uf0LmV6Fs4",
    "title": "Enterprise Platform Developer | PSA platforms - Remote (US based)",
    "company": "Trace3",
@@ -5555,10 +5925,41 @@
    "posted": "2026-12-23T00:13:47Z"
   },
   {
+   "id": "0N5zp3kW1HFPjOC",
+   "title": "IT Software Engineer",
+   "company": "Nelnet",
+   "url": "https://aiapply.co/jobs/0N5zp3kW1HFPjOC?l=7bf54&utm_source=github&utm_medium=readme&utm_content=0N5zp3kW1HFPjOC&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "NE"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "AWS",
+    "C#",
+    "CSS",
+    "HTML",
+    "JavaScript",
+    "MongoDB",
+    "MySQL",
+    "PostgreSQL",
+    "Relational Databases",
+    "SQL Server"
+   ],
+   "posted": "2026-12-23T00:00:00Z"
+  },
+  {
    "id": "0Nz5m4kW1HFPjOC",
    "title": "Staff Security Engineer",
    "company": "CVS Health",
-   "url": "https://aiapply.co/jobs/0Nz5m4kW1HFPjOC?l=2250f&utm_source=github&utm_medium=readme&utm_content=0Nz5m4kW1HFPjOC&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/0Nz5m4kW1HFPjOC?l=2250f&utm_source=github&utm_medium=readme&utm_content=0Nz5m4kW1HFPjOC&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [
     "ND",
@@ -5710,7 +6111,7 @@
    "id": "4v83ouXAibel2N5",
    "title": "Senior Software Development Engineer",
    "company": "CVS Health",
-   "url": "https://aiapply.co/jobs/4v83ouXAibel2N5?l=75b3f&utm_source=github&utm_medium=readme&utm_content=4v83ouXAibel2N5&utm_job_tier=2&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/4v83ouXAibel2N5?l=75b3f&utm_source=github&utm_medium=readme&utm_content=4v83ouXAibel2N5&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [
     "IL"
@@ -5823,37 +6224,6 @@
     "CI/CD",
     "Infrastructure as Code",
     "Microsoft Azure"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "4volUeXAibel2N5",
-   "title": "Senior AI/ML Technical Content Developer",
-   "company": "Accenture",
-   "url": "https://aiapply.co/jobs/4volUeXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4volUeXAibel2N5&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "TX"
-   ],
-   "salary_min": 62800.0,
-   "salary_max": 182600.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Adult Learning",
-    "Curriculum Development",
-    "Instructional Design",
-    "Large Language Models",
-    "LLM Application Development",
-    "Machine Learning",
-    "Python",
-    "PyTorch",
-    "scikit-learn",
-    "Statistical Analysis"
    ],
    "posted": "2026-12-23T00:00:00Z"
   },
@@ -6100,6 +6470,37 @@
    "posted": "2026-12-23T00:00:00Z"
   },
   {
+   "id": "A8QfCjyy13eONSw",
+   "title": "Full Stack Engineer Senior",
+   "company": "GDIT",
+   "url": "https://aiapply.co/jobs/A8QfCjyy13eONSw?l=2250f&utm_source=github&utm_medium=readme&utm_content=A8QfCjyy13eONSw&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "MD"
+   ],
+   "salary_min": 119000.0,
+   "salary_max": 161000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "Apache Tomcat",
+    "Full-Stack Development",
+    "Java",
+    "JavaScript",
+    "jQuery",
+    "Microservices",
+    "PostgreSQL",
+    "React",
+    "REST APIs",
+    "Web Application Development"
+   ],
+   "posted": "2026-12-23T00:00:00Z"
+  },
+  {
    "id": "CWpHRFLrY6A4SNv",
    "title": "Senior ProServe Cloud Architect - Connect, Amazon Connect Center of Delivery Excellence",
    "company": "Amazon",
@@ -6335,7 +6736,7 @@
    "id": "HIJbkSv98UK2cy5",
    "title": "Data Architect",
    "company": "Velera",
-   "url": "https://aiapply.co/jobs/HIJbkSv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HIJbkSv98UK2cy5&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/HIJbkSv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HIJbkSv98UK2cy5&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 110100.0,
@@ -6941,72 +7342,6 @@
    "posted": "2026-12-23T00:00:00Z"
   },
   {
-   "id": "fSb8s36aTSO7Zzj",
-   "title": "Cybersecurity Engineer Associate",
-   "company": "Advocate Health",
-   "url": "https://aiapply.co/jobs/fSb8s36aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fSb8s36aTSO7Zzj&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "AL",
-    "AK",
-    "AZ",
-    "AR",
-    "DE",
-    "FL",
-    "GA",
-    "ID",
-    "IL",
-    "IN",
-    "IA",
-    "KS",
-    "KY",
-    "ME",
-    "MI",
-    "MS",
-    "MO",
-    "MT",
-    "NE",
-    "NV",
-    "NH",
-    "NM",
-    "NC",
-    "ND",
-    "OH",
-    "OK",
-    "PA",
-    "SC",
-    "SD",
-    "TN",
-    "TX",
-    "UT",
-    "VA",
-    "WV",
-    "WI",
-    "WY"
-   ],
-   "salary_min": 68744.0,
-   "salary_max": 103168.0,
-   "salary_period": "year",
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Cybersecurity",
-    "Cybersecurity Project Management",
-    "Cybersecurity Training",
-    "HIPAA",
-    "Incident Response",
-    "NIST Cybersecurity Framework",
-    "PCI DSS",
-    "Risk Assessment",
-    "Security Controls",
-    "Security Monitoring"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
    "id": "fSbEzt6aTSO7Zzj",
    "title": "Security Engineer",
    "company": "Meta",
@@ -7558,7 +7893,7 @@
    "id": "xtMEaTcT9esXfSL",
    "title": "Director of Engineering",
    "company": "Jonas Software",
-   "url": "https://aiapply.co/jobs/xtMEaTcT9esXfSL?l=2250f&utm_source=github&utm_medium=readme&utm_content=xtMEaTcT9esXfSL&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/xtMEaTcT9esXfSL?l=2250f&utm_source=github&utm_medium=readme&utm_content=xtMEaTcT9esXfSL&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 120000.0,
@@ -7616,7 +7951,7 @@
    "id": "zZd3oD76wJ1N7Bj",
    "title": "Principal Architect, AdTech, Enterprise Architecture",
    "company": "Comcast Resume",
-   "url": "https://aiapply.co/jobs/zZd3oD76wJ1N7Bj?l=2250f&utm_source=github&utm_medium=readme&utm_content=zZd3oD76wJ1N7Bj&utm_job_tier=2&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/zZd3oD76wJ1N7Bj?l=2250f&utm_source=github&utm_medium=readme&utm_content=zZd3oD76wJ1N7Bj&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [
     "NY",
@@ -7649,7 +7984,7 @@
    "id": "zZdtKy76wJ1N7Bj",
    "title": "Senior Software Engineer",
    "company": "Walmart",
-   "url": "https://aiapply.co/jobs/zZdtKy76wJ1N7Bj?l=2250f&utm_source=github&utm_medium=readme&utm_content=zZdtKy76wJ1N7Bj&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/zZdtKy76wJ1N7Bj?l=2250f&utm_source=github&utm_medium=readme&utm_content=zZdtKy76wJ1N7Bj&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 90000.0,
@@ -7818,6 +8153,35 @@
     "Production ML Operations"
    ],
    "posted": "2026-12-22T23:16:01Z"
+  },
+  {
+   "id": "BFFURUW6dDpi3xf",
+   "title": "VP, Engineering",
+   "company": "TailorCare",
+   "url": "https://aiapply.co/jobs/BFFURUW6dDpi3xf?l=2250f&utm_source=github&utm_medium=readme&utm_content=BFFURUW6dDpi3xf&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Cloud computing",
+    "Data science",
+    "Healthcare technology",
+    "HIPAA compliance",
+    "Leadership",
+    "Machine learning",
+    "Product management",
+    "Software engineering",
+    "System architecture",
+    "Team development"
+   ],
+   "posted": "2026-12-22T23:15:13Z"
   },
   {
    "id": "bqWlVXrG6s4ta3T",
@@ -8022,7 +8386,7 @@
   },
   {
    "id": "A89nAayy13eONSw",
-   "title": "Remote GTM & AI Systems Engineer (Part-Time to Full-Time)",
+   "title": "GTM AI Systems Engineer (Remote Part-Time)",
    "company": "Chatterboxes",
    "url": "https://aiapply.co/jobs/A89nAayy13eONSw?l=2250f&utm_source=github&utm_medium=readme&utm_content=A89nAayy13eONSw&utm_job_tier=2&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
@@ -8040,12 +8404,12 @@
     "AI agents",
     "AI workflow development",
     "APIs",
+    "Automation monitoring",
     "Automation platforms",
+    "Automation testing",
     "Automation testing and monitoring",
     "Claude",
-    "Go-to-market systems",
-    "User roles and permissions",
-    "Webhooks"
+    "Data access control"
    ],
    "posted": "2026-12-22T22:30:24Z"
   },
@@ -8053,7 +8417,7 @@
    "id": "cghFtsBRKEhUZTx",
    "title": "Senior Software Engineer - Compliance Engineering",
    "company": "Octane",
-   "url": "https://aiapply.co/jobs/cghFtsBRKEhUZTx?l=2250f&utm_source=github&utm_medium=readme&utm_content=cghFtsBRKEhUZTx&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/cghFtsBRKEhUZTx?l=2250f&utm_source=github&utm_medium=readme&utm_content=cghFtsBRKEhUZTx&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 145000.0,
@@ -8082,7 +8446,7 @@
    "id": "qUsOdpiCK0LFpYS",
    "title": "Software Engineer II - Compliance Engineering",
    "company": "Octane",
-   "url": "https://aiapply.co/jobs/qUsOdpiCK0LFpYS?l=2250f&utm_source=github&utm_medium=readme&utm_content=qUsOdpiCK0LFpYS&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/qUsOdpiCK0LFpYS?l=2250f&utm_source=github&utm_medium=readme&utm_content=qUsOdpiCK0LFpYS&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 115000.0,
@@ -8195,6 +8559,35 @@
    "posted": "2026-12-22T21:13:55Z"
   },
   {
+   "id": "Prvr4F3dcbfOhCu",
+   "title": "Developer Relations Engineer",
+   "company": "Tailscale",
+   "url": "https://aiapply.co/jobs/Prvr4F3dcbfOhCu?l=2250f&utm_source=github&utm_medium=readme&utm_content=Prvr4F3dcbfOhCu&utm_job_tier=2&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 127000.0,
+   "salary_max": 141000.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Cybersecurity",
+    "Debugging",
+    "Developer education",
+    "Developer relations",
+    "Infrastructure",
+    "Networking",
+    "Public speaking",
+    "Software engineering",
+    "Technical communication",
+    "Technical writing"
+   ],
+   "posted": "2026-12-22T20:57:59Z"
+  },
+  {
    "id": "FwkyBVsW4tE9fDr",
    "title": "Quality Automation & Security Engineer",
    "company": "WILCORE TECHNOLOGIES INC",
@@ -8227,7 +8620,7 @@
    "id": "4v8HeYXAibel2N5",
    "title": "Senior Software Engineer, Platform Hardening",
    "company": "Block",
-   "url": "https://aiapply.co/jobs/4v8HeYXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4v8HeYXAibel2N5&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/4v8HeYXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4v8HeYXAibel2N5&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [
     "CA"
@@ -8347,6 +8740,59 @@
     "Version Control"
    ],
    "posted": "2026-12-22T20:44:56Z"
+  },
+  {
+   "id": "Fw3blrsW4tE9fDr",
+   "title": "Senior Forward Deployed Engineer (Full-Stack)",
+   "company": "Dscout",
+   "url": "https://aiapply.co/jobs/Fw3blrsW4tE9fDr?l=2250f&utm_source=github&utm_medium=readme&utm_content=Fw3blrsW4tE9fDr&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 250000.0,
+   "salary_max": 400000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "AI coding agents",
+    "customer communication",
+    "data pipelines",
+    "full-stack software development",
+    "LLMs (Large Language Models)"
+   ],
+   "posted": "2026-12-22T20:43:22Z"
+  },
+  {
+   "id": "S7IFRtabf0EVMZP",
+   "title": "Cybersecurity Engineer",
+   "company": "Dscout",
+   "url": "https://aiapply.co/jobs/S7IFRtabf0EVMZP?l=2250f&utm_source=github&utm_medium=readme&utm_content=S7IFRtabf0EVMZP&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "AWS",
+    "cloud computing",
+    "cybersecurity",
+    "incident response",
+    "security controls",
+    "security frameworks",
+    "security monitoring tools",
+    "security policies",
+    "threat monitoring",
+    "vulnerability assessment"
+   ],
+   "posted": "2026-12-22T20:43:22Z"
   },
   {
    "id": "eX6HLDd5D1kZWBM",
@@ -8539,6 +8985,35 @@
     "Workflow Orchestration"
    ],
    "posted": "2026-12-22T20:02:11Z"
+  },
+  {
+   "id": "O6hSVs4nDoiWVSY",
+   "title": "Software Engineer, Aperture",
+   "company": "Tailscale",
+   "url": "https://aiapply.co/jobs/O6hSVs4nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=O6hSVs4nDoiWVSY&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 163000.0,
+   "salary_max": 226000.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "Coding agents",
+    "Error handling",
+    "Go",
+    "LLMs",
+    "Networking",
+    "Observability",
+    "Operational tooling",
+    "Production software",
+    "Prototype development",
+    "Security"
+   ],
+   "posted": "2026-12-22T20:01:40Z"
   },
   {
    "id": "j3QwY8AWIFAl3OE",
@@ -9009,95 +9484,6 @@
    "posted": "2026-12-22T17:52:39Z"
   },
   {
-   "id": "8Dx3NWnU0Ty6BH4",
-   "title": "Mainframe z/OS Performance Engineer",
-   "company": "True Talent Solutions Partners",
-   "url": "https://aiapply.co/jobs/8Dx3NWnU0Ty6BH4?l=2250f&utm_source=github&utm_medium=readme&utm_content=8Dx3NWnU0Ty6BH4&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 130000.0,
-   "salary_max": 160000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Capacity Planning",
-    "Mainframe z/OS",
-    "MICS",
-    "MXG",
-    "OMEGAMON",
-    "Performance Engineering",
-    "RMF Monitor",
-    "SAS Programming",
-    "SMF",
-    "Workload Manager (WLM)"
-   ],
-   "posted": "2026-12-22T17:52:14Z"
-  },
-  {
-   "id": "Tj5PcGtJrNze0Qp",
-   "title": "Sr. Cloud and Python Developer",
-   "company": "Spatial Front, Inc.",
-   "url": "https://aiapply.co/jobs/Tj5PcGtJrNze0Qp?l=2250f&utm_source=github&utm_medium=readme&utm_content=Tj5PcGtJrNze0Qp&utm_job_tier=2&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "VA"
-   ],
-   "salary_min": 150000.0,
-   "salary_max": 180000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Amazon ECS",
-    "AWS",
-    "AWS Glue",
-    "AWS Lambda",
-    "Cloud Migration",
-    "Cloud-Native Architecture",
-    "Docker",
-    "PostgreSQL",
-    "Python",
-    "Serverless Architecture"
-   ],
-   "posted": "2026-12-22T17:50:35Z"
-  },
-  {
-   "id": "eXAlsxd5D1kZWBM",
-   "title": "Senior Software Engineer",
-   "company": "True Talent Solutions Partners",
-   "url": "https://aiapply.co/jobs/eXAlsxd5D1kZWBM?l=2250f&utm_source=github&utm_medium=readme&utm_content=eXAlsxd5D1kZWBM&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 197000.0,
-   "salary_max": 207000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "Backend Development",
-    "Frontend Development",
-    "Full-Stack Software Engineering",
-    "Next.js",
-    "Node.js",
-    "PostgreSQL",
-    "Product Development",
-    "React",
-    "TypeScript",
-    "User Research"
-   ],
-   "posted": "2026-12-22T17:49:45Z"
-  },
-  {
    "id": "V1ggo6G8MJrCtA9",
    "title": "Solutions Architect",
    "company": "HugeInc",
@@ -9154,35 +9540,6 @@
     "Terraform"
    ],
    "posted": "2026-12-22T17:48:38Z"
-  },
-  {
-   "id": "cg3TasBRKEhUZTx",
-   "title": "Senior Software Engineer",
-   "company": "ODIN Labs",
-   "url": "https://aiapply.co/jobs/cg3TasBRKEhUZTx?l=2250f&utm_source=github&utm_medium=readme&utm_content=cg3TasBRKEhUZTx&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "API Design",
-    "Backend Development",
-    "Data Modeling",
-    "Full-Stack Development",
-    "Mobile Development",
-    "Project Delivery",
-    "Software Architecture",
-    "Software Testing",
-    "Technical Leadership",
-    "Web Development"
-   ],
-   "posted": "2026-12-22T17:47:18Z"
   },
   {
    "id": "iO0vHClmuFbQSGE",
@@ -9272,6 +9629,32 @@
    "posted": "2026-12-22T17:28:34Z"
   },
   {
+   "id": "NcYYNmCmerfySwi",
+   "title": "Senior Infrastructure Engineer",
+   "company": "Mercury",
+   "url": "https://aiapply.co/jobs/NcYYNmCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NcYYNmCmerfySwi&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 166600.0,
+   "salary_max": 250900.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Authentication",
+    "Distributed Systems",
+    "Kubernetes",
+    "Operational tooling",
+    "Platform Design",
+    "Service Discovery",
+    "Service Mesh"
+   ],
+   "posted": "2026-12-22T17:25:32Z"
+  },
+  {
    "id": "vIlKkL57zEn2YHq",
    "title": "Sr. Architect | Dynatrace/Observability (Remote)",
    "company": "Trace3",
@@ -9355,6 +9738,35 @@
     "Threat Intelligence",
     "Threat-Informed Prioritization",
     "Vulnerability Management"
+   ],
+   "posted": "2026-12-22T17:09:58Z"
+  },
+  {
+   "id": "j3uVIeAWIFAl3OE",
+   "title": "Sr. Solutions Architect | Security (Remote)",
+   "company": "Trace3",
+   "url": "https://aiapply.co/jobs/j3uVIeAWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j3uVIeAWIFAl3OE&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Bill of Materials (BOM)",
+    "Client Requirements Analysis",
+    "IT Infrastructure",
+    "Pre-Sales Consulting",
+    "Sales Strategy",
+    "Solution Proposal Development",
+    "Solutions Architecture",
+    "Statement of Work (SOW) Development",
+    "Systems Integration",
+    "Technical Consulting"
    ],
    "posted": "2026-12-22T17:09:58Z"
   },
@@ -9444,6 +9856,122 @@
     "Synthetic Media Detection"
    ],
    "posted": "2026-12-22T17:07:26Z"
+  },
+  {
+   "id": "8DEmqMnU0Ty6BH4",
+   "title": "Lead Full Stack Engineer",
+   "company": "Zeta Global",
+   "url": "https://aiapply.co/jobs/8DEmqMnU0Ty6BH4?l=2250f&utm_source=github&utm_medium=readme&utm_content=8DEmqMnU0Ty6BH4&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 190000.0,
+   "salary_max": 230000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "AWS",
+    "Java",
+    "Kubernetes",
+    "Node.js",
+    "Python",
+    "React",
+    "REST APIs",
+    "Ruby",
+    "Thrift",
+    "TypeScript"
+   ],
+   "posted": "2026-12-22T17:06:57Z"
+  },
+  {
+   "id": "4vsTwdXAibel2N5",
+   "title": "Senior QA Engineer, Data Analytics",
+   "company": "Zeta Global",
+   "url": "https://aiapply.co/jobs/4vsTwdXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vsTwdXAibel2N5&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 160000.0,
+   "salary_max": 180000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "API Testing",
+    "CI/CD",
+    "Data Analytics Testing",
+    "ETL Testing",
+    "Integration Testing",
+    "Python",
+    "Quality Assurance",
+    "SQL",
+    "Test Automation",
+    "UI Testing"
+   ],
+   "posted": "2026-12-22T17:06:56Z"
+  },
+  {
+   "id": "voPs1k57zEn2YHq",
+   "title": "Senior Frontend Engineer",
+   "company": "Zeta Global",
+   "url": "https://aiapply.co/jobs/voPs1k57zEn2YHq?l=2250f&utm_source=github&utm_medium=readme&utm_content=voPs1k57zEn2YHq&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 170000.0,
+   "salary_max": 190000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "API integration",
+    "Automated testing",
+    "CI/CD",
+    "CSS",
+    "End-to-end testing",
+    "Frontend architecture",
+    "HTML",
+    "JavaScript",
+    "React",
+    "TypeScript"
+   ],
+   "posted": "2026-12-22T17:06:54Z"
+  },
+  {
+   "id": "oGr3OUznRNODwmB",
+   "title": "Senior Full Stack Engineer",
+   "company": "Zeta Global",
+   "url": "https://aiapply.co/jobs/oGr3OUznRNODwmB?l=2250f&utm_source=github&utm_medium=readme&utm_content=oGr3OUznRNODwmB&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 170000.0,
+   "salary_max": 190000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "AWS",
+    "Backend architecture",
+    "Kubernetes",
+    "Node.js",
+    "Python",
+    "React",
+    "REST APIs",
+    "Ruby",
+    "Thrift",
+    "TypeScript"
+   ],
+   "posted": "2026-12-22T17:06:49Z"
   },
   {
    "id": "dfylIOUdJQVyuvj",
@@ -9803,7 +10331,7 @@
    "id": "IViSLQoptMhoKUB",
    "title": "Associate Director, Delivery (Engineering) US Remote",
    "company": "DEPT®",
-   "url": "https://aiapply.co/jobs/IViSLQoptMhoKUB?l=2250f&utm_source=github&utm_medium=readme&utm_content=IViSLQoptMhoKUB&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/IViSLQoptMhoKUB?l=2250f&utm_source=github&utm_medium=readme&utm_content=IViSLQoptMhoKUB&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 96200.0,
@@ -9827,35 +10355,6 @@
     "Technical implementation"
    ],
    "posted": "2026-12-22T16:27:05Z"
-  },
-  {
-   "id": "RMUzWoV0PtgE5as",
-   "title": "Sr Software Engineer",
-   "company": "NBCUniversal",
-   "url": "https://aiapply.co/jobs/RMUzWoV0PtgE5as?l=2250f&utm_source=github&utm_medium=readme&utm_content=RMUzWoV0PtgE5as&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 120000.0,
-   "salary_max": 160000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "AWS",
-    "Cloud-Native Architecture",
-    "Distributed Systems",
-    "Event-Driven Architecture",
-    "Large Language Models (LLMs)",
-    "Microservices",
-    "Prompt Engineering",
-    "Python",
-    "REST APIs",
-    "Workflow Orchestration"
-   ],
-   "posted": "2026-12-22T16:23:09Z"
   },
   {
    "id": "cg1NjKBRKEhUZTx",
@@ -10454,32 +10953,6 @@
    "posted": "2026-12-22T15:21:21Z"
   },
   {
-   "id": "LWRcy5xEZrbKUJA",
-   "title": "Front End Software Engineer, Consumer Engineering",
-   "company": "Reddit",
-   "url": "https://aiapply.co/jobs/LWRcy5xEZrbKUJA?l=2250f&utm_source=github&utm_medium=readme&utm_content=LWRcy5xEZrbKUJA&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 164200.0,
-   "salary_max": 229900.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "Angular",
-    "CSS",
-    "ES6",
-    "Javascript",
-    "React",
-    "Typescript",
-    "Vue"
-   ],
-   "posted": "2026-12-22T15:21:21Z"
-  },
-  {
    "id": "HIr4Qev98UK2cy5",
    "title": "Engineering Manager, TRUST & Travel Rule",
    "company": "Coinbase",
@@ -10537,6 +11010,35 @@
     "Test-driven development"
    ],
    "posted": "2026-12-22T15:09:20Z"
+  },
+  {
+   "id": "OHhBei4nDoiWVSY",
+   "title": "Senior Software Engineer (Platform Core)",
+   "company": "Pindrop",
+   "url": "https://aiapply.co/jobs/OHhBei4nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=OHhBei4nDoiWVSY&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 130000.0,
+   "salary_max": 170000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "API development",
+    "AWS",
+    "Backend development",
+    "Concurrency",
+    "Distributed systems",
+    "Docker",
+    "Go",
+    "Google Cloud Platform",
+    "Kubernetes",
+    "Python"
+   ],
+   "posted": "2026-12-22T15:06:37Z"
   },
   {
    "id": "09LSmukW1HFPjOC",
@@ -10921,7 +11423,7 @@
    "id": "nKcWqSboOMr37Rm",
    "title": "Software Engineer, Product Engineering",
    "company": "EVB",
-   "url": "https://aiapply.co/jobs/nKcWqSboOMr37Rm?l=2250f&utm_source=github&utm_medium=readme&utm_content=nKcWqSboOMr37Rm&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
+   "url": "https://aiapply.co/jobs/nKcWqSboOMr37Rm?l=2250f&utm_source=github&utm_medium=readme&utm_content=nKcWqSboOMr37Rm&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 120000.0,
@@ -10945,6 +11447,35 @@
     "TypeScript"
    ],
    "posted": "2026-12-22T11:52:52Z"
+  },
+  {
+   "id": "ZuADPDpxgLvw2kc",
+   "title": "Software Engineer I",
+   "company": "Wurl",
+   "url": "https://aiapply.co/jobs/ZuADPDpxgLvw2kc?l=2250f&utm_source=github&utm_medium=readme&utm_content=ZuADPDpxgLvw2kc&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 110000.0,
+   "salary_max": 182000.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "AWS",
+    "CI/CD",
+    "Git",
+    "HTTP",
+    "JSON",
+    "Production debugging",
+    "Python",
+    "REST APIs",
+    "System monitoring",
+    "Test-driven development"
+   ],
+   "posted": "2026-12-22T11:46:07Z"
   },
   {
    "id": "pmfSr3Mu1Pi6akd",
@@ -11003,35 +11534,6 @@
     "Rules Engine"
    ],
    "posted": "2026-12-22T08:31:20Z"
-  },
-  {
-   "id": "7pGIJaRAx6uNV4j",
-   "title": "Cloud Automation Architect (GCP)",
-   "company": "NTT DATA  Services",
-   "url": "https://aiapply.co/jobs/7pGIJaRAx6uNV4j?l=2250f&utm_source=github&utm_medium=readme&utm_content=7pGIJaRAx6uNV4j&utm_job_tier=2&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 105840.0,
-   "salary_max": 196000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Azure DevOps (ADO)",
-    "CI/CD pipelines",
-    "cloud engineering",
-    "DevOps",
-    "infrastructure engineering",
-    "Jenkins",
-    "networking",
-    "platform engineering",
-    "software engineering",
-    "systems engineering"
-   ],
-   "posted": "2026-12-22T08:00:00Z"
   },
   {
    "id": "8DRlxInU0Ty6BH4",
@@ -11609,577 +12111,6 @@
     "Rocky Linux",
     "SELinux",
     "Vulnerability Management"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "0NzQpBkW1HFPjOC",
-   "title": "Databricks Platform Engineer",
-   "company": "Lentech Inc.",
-   "url": "https://aiapply.co/jobs/0NzQpBkW1HFPjOC?l=2250f&utm_source=github&utm_medium=readme&utm_content=0NzQpBkW1HFPjOC&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "AWS",
-    "Bash",
-    "CI/CD",
-    "Cloud Computing",
-    "Databricks",
-    "Git",
-    "Infrastructure as Code",
-    "Python",
-    "Terraform",
-    "Terragrunt"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "4v3UqJXAibel2N5",
-   "title": "Test Engineer - Mid",
-   "company": "GDIT",
-   "url": "https://aiapply.co/jobs/4v3UqJXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4v3UqJXAibel2N5&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "MD"
-   ],
-   "salary_min": 113381.0,
-   "salary_max": 153399.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "API Testing",
-    "Automated Testing",
-    "Defect Management",
-    "Functional Testing",
-    "Issue Triage",
-    "Manual Testing",
-    "System Testing",
-    "Test Execution",
-    "Test Planning",
-    "Test Script Development"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "4v8vFCXAibel2N5",
-   "title": "Full Stack Software Engineer | Las Vegas, NV| Remote",
-   "company": "IMEG",
-   "url": "https://aiapply.co/jobs/4v8vFCXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4v8vFCXAibel2N5&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "AZ",
-    "IL",
-    "IN",
-    "IA",
-    "MO",
-    "OH"
-   ],
-   "salary_min": 115000.0,
-   "salary_max": 120000.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "C#",
-    "Code Management",
-    "Database Management",
-    "Git",
-    "HTML5",
-    "JavaScript",
-    "Jira",
-    "MVVM",
-    "Object-Oriented Programming",
-    "Operating Systems"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "6aTu5nH5JZ6Vhn3",
-   "title": "Database Engineer",
-   "company": "AIS (Applied Information Sciences)",
-   "url": "https://aiapply.co/jobs/6aTu5nH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6aTu5nH5JZ6Vhn3&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "VA"
-   ],
-   "salary_min": 90000.0,
-   "salary_max": 137000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "AWS",
-    "Azure",
-    "Data integrity validation",
-    "Database administration",
-    "Database migration",
-    "Database performance tuning",
-    "Database troubleshooting",
-    "Oracle",
-    "PostgreSQL",
-    "SQL Server"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "6ab2f4H5JZ6Vhn3",
-   "title": "Lead DevOps Engineer",
-   "company": "Reliance Matrix",
-   "url": "https://aiapply.co/jobs/6ab2f4H5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6ab2f4H5JZ6Vhn3&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "PA"
-   ],
-   "salary_min": 118010.0,
-   "salary_max": 170120.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "CI/CD",
-    "Cloud engineering",
-    "Container orchestration",
-    "DevOps",
-    "Infrastructure as code",
-    "Infrastructure engineering",
-    "Observability",
-    "Platform engineering",
-    "Reliability engineering",
-    "Site reliability engineering"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "6abOPSH5JZ6Vhn3",
-   "title": "Lead Tenable Engineer, Engineering Resolution",
-   "company": "CACI International",
-   "url": "https://aiapply.co/jobs/6abOPSH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6abOPSH5JZ6Vhn3&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 105100.0,
-   "salary_max": 231100.0,
-   "salary_period": "year",
-   "experience": "Manager",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "ACAS Engineering",
-    "Ansible",
-    "Bash",
-    "DevOps",
-    "Linux hardening",
-    "PowerShell",
-    "Python",
-    "Red Hat Linux",
-    "Ruby",
-    "Tenable ACAS"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "6abX6pH5JZ6Vhn3",
-   "title": "Test Engineer",
-   "company": "General Dynamics Information Technology",
-   "url": "https://aiapply.co/jobs/6abX6pH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6abX6pH5JZ6Vhn3&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "MD"
-   ],
-   "salary_min": 98495.0,
-   "salary_max": 133259.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Automated Testing",
-    "Defect Management",
-    "Functional Testing",
-    "Issue Triage",
-    "Manual Testing",
-    "System Testing",
-    "Test Case Design",
-    "Test Execution",
-    "Test Planning",
-    "Test Reporting"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "6abd1yH5JZ6Vhn3",
-   "title": "Cloud-Native Test Automation Engineer",
-   "company": "Bright Vision Technologies",
-   "url": "https://aiapply.co/jobs/6abd1yH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6abd1yH5JZ6Vhn3&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 115000.0,
-   "salary_max": 165000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "API Testing",
-    "Cloud Infrastructure",
-    "Cloud Networking",
-    "Containers",
-    "Functional Testing",
-    "Infrastructure as Code",
-    "Integration Testing",
-    "Kubernetes",
-    "Regression Testing",
-    "Test Automation"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "6aroJeH5JZ6Vhn3",
-   "title": "Senior Software Engineer, AI Core Platform",
-   "company": "Blackbaud",
-   "url": "https://aiapply.co/jobs/6aroJeH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6aroJeH5JZ6Vhn3&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 117200.0,
-   "salary_max": 157500.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Agent orchestration",
-    "AI platform engineering",
-    "Data engineering",
-    "Data pipelines",
-    "Entity resolution",
-    "LLM applications",
-    "Machine learning",
-    "Model evaluation",
-    "Prompt engineering",
-    "Software engineering"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "6arvNsH5JZ6Vhn3",
-   "title": "Systems Engineer",
-   "company": "Hewlett Packard Enterprise",
-   "url": "https://aiapply.co/jobs/6arvNsH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6arvNsH5JZ6Vhn3&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 151500.0,
-   "salary_max": 355000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "BGP",
-    "Data center networking",
-    "IS-IS",
-    "Network architecture",
-    "Network security",
-    "OSPF",
-    "Pre-sales engineering",
-    "Routing",
-    "Switching",
-    "WAN"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "8DcKaanU0Ty6BH4",
-   "title": "Senior Software Engineer (DWEP Subject Matter Expert) Onsite or Remote",
-   "company": "UDR Consulting Inc",
-   "url": "https://aiapply.co/jobs/8DcKaanU0Ty6BH4?l=2250f&utm_source=github&utm_medium=readme&utm_content=8DcKaanU0Ty6BH4&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "Application design",
-    "Configuration management",
-    "Database administration",
-    "Debugging",
-    "Programming",
-    "Requirements analysis",
-    "Root cause analysis",
-    "Software development",
-    "Software engineering",
-    "Software testing"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "8DcZZKnU0Ty6BH4",
-   "title": "Oracle Analytics Cloud Developer",
-   "company": "Bright Vision Technologies",
-   "url": "https://aiapply.co/jobs/8DcZZKnU0Ty6BH4?l=2250f&utm_source=github&utm_medium=readme&utm_content=8DcZZKnU0Ty6BH4&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 115000.0,
-   "salary_max": 165000.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Automation",
-    "Cloud Infrastructure",
-    "Cloud Security",
-    "Containerization",
-    "Identity and Access Management",
-    "Infrastructure as Code",
-    "Kubernetes",
-    "Monitoring",
-    "Networking",
-    "Oracle Analytics Cloud"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "8DxPYNnU0Ty6BH4",
-   "title": "Information Security Architect - REMOTE",
-   "company": "Velera",
-   "url": "https://aiapply.co/jobs/8DxPYNnU0Ty6BH4?l=2250f&utm_source=github&utm_medium=readme&utm_content=8DxPYNnU0Ty6BH4&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 95800.0,
-   "salary_max": 153200.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Application Security",
-    "Cloud Security",
-    "Firewall Management",
-    "Information Security",
-    "Network Security",
-    "Penetration Testing",
-    "Security Architecture",
-    "VPN",
-    "Vulnerability Assessment",
-    "Wireless Security"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "AZWoFyy13eONSwU",
-   "title": "Principal Machine Learning Engineer (Agent Orchestration)",
-   "company": "Zillow",
-   "url": "https://aiapply.co/jobs/AZWoFyy13eONSwU?l=2250f&utm_source=github&utm_medium=readme&utm_content=AZWoFyy13eONSwU&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 199000.0,
-   "salary_max": 334600.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "AI infrastructure deployment",
-    "AI Planning",
-    "Deep Reasoning",
-    "Large Language Models",
-    "Model evaluation",
-    "Multi-agent Systems",
-    "Natural Language Processing",
-    "Prototyping",
-    "Reinforcement Learning",
-    "System design"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "BFhEdlW6dDpi3xf",
-   "title": "Principal AI Architect",
-   "company": "Westinghouse Electric Company, LLC",
-   "url": "https://aiapply.co/jobs/BFhEdlW6dDpi3xf?l=2250f&utm_source=github&utm_medium=readme&utm_content=BFhEdlW6dDpi3xf&utm_job_tier=3&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 249600.0,
-   "salary_max": 291200.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Agent Frameworks",
-    "AI Architecture",
-    "Frontend Development",
-    "Generative AI",
-    "LLM Systems",
-    "Prompt Engineering",
-    "Python",
-    "Retrieval-Augmented Generation (RAG)",
-    "SvelteKit",
-    "Vector Databases"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "BgEYsrW6dDpi3xf",
-   "title": "Principal Software Engineer (Location Services)",
-   "company": "CoreLogic",
-   "url": "https://aiapply.co/jobs/BgEYsrW6dDpi3xf?l=2250f&utm_source=github&utm_medium=readme&utm_content=BgEYsrW6dDpi3xf&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 134400.0,
-   "salary_max": 199000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "cloud-native services",
-    "containerization",
-    "data storage technologies",
-    "distributed systems",
-    "geospatial concepts",
-    "performance tuning",
-    "programming languages",
-    "scalability testing",
-    "software engineering",
-    "system architecture"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "CWZ920LrY6A4SNv",
-   "title": "Test Automation Engineer - Mid",
-   "company": "GDIT",
-   "url": "https://aiapply.co/jobs/CWZ920LrY6A4SNv?l=2250f&utm_source=github&utm_medium=readme&utm_content=CWZ920LrY6A4SNv&utm_job_tier=1&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "MD"
-   ],
-   "salary_min": 113381.0,
-   "salary_max": 153399.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "API Testing",
-    "Automated Test Scripts",
-    "Automated Testing",
-    "Data Conversion Testing",
-    "Data Validation",
-    "Database Testing",
-    "PostgreSQL",
-    "Source-to-Target Mapping",
-    "SQL",
-    "Test Automation Frameworks"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "CWpTJPLrY6A4SNv",
-   "title": "Staff Software Engineer - Backend",
-   "company": "Agiloft",
-   "url": "https://aiapply.co/jobs/CWpTJPLrY6A4SNv?l=2250f&utm_source=github&utm_medium=readme&utm_content=CWpTJPLrY6A4SNv&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "AI-Assisted Software Engineering",
-    "API Design",
-    "Automated Testing",
-    "Backend Software Architecture",
-    "CI/CD",
-    "Cloud Operations",
-    "DevOps",
-    "Infrastructure as Code",
-    "Software Development",
-    "Technical Leadership"
-   ],
-   "posted": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "ELR9l9QKhbTAsUM",
-   "title": "Senior Software Engineer",
-   "company": "TRIMEDX",
-   "url": "https://aiapply.co/jobs/ELR9l9QKhbTAsUM?l=5cca3&utm_source=github&utm_medium=readme&utm_content=ELR9l9QKhbTAsUM&utm_job_tier=4&utm_campaign=remote-software-engineer-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "TN",
-    "CO"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "API Development",
-    "Backend Development",
-    "Full-Stack Development",
-    "SaaS Application Development",
-    "Software Design",
-    "Software Development",
-    "Software Maintenance",
-    "Software Testing",
-    "Troubleshooting",
-    "Web Application Development"
    ],
    "posted": "2026-12-22T00:00:00Z"
   }
